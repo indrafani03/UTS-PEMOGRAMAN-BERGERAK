@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Layout Register (tema INFO KAMPUS) -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fillViewport="true"
+    tools:context=".Register">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- ===== Logo UNSIA (rasio asli dijaga agar tidak gepeng) ===== -->
+        <ImageView
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="72dp"
+            android:adjustViewBounds="true"
+            android:contentDescription="Logo UNSIA"
+            android:scaleType="fitCenter"
+            android:src="@drawable/logounsia" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="12dp"
+            android:text="REGISTER"
+            android:textColor="@color/ink"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Buat akun baru untuk melanjutkan"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp" />
+
+        <!-- ===== Username ===== -->
+        <TextView style="@style/LabelInput" android:text="Username" />
+
+        <LinearLayout style="@style/BoxInput">
+            <ImageView style="@style/IconInput" android:src="@drawable/ic_person" />
+            <EditText
+                android:id="@+id/etUsernameReg"
+                style="@style/FieldInput"
+                android:hint="Masukkan username"
+                android:inputType="text" />
+        </LinearLayout>
+
+        <!-- ===== Password ===== -->
+        <TextView style="@style/LabelInput" android:text="Password" />
+
+        <LinearLayout style="@style/BoxInput">
+            <ImageView style="@style/IconInput" android:src="@drawable/ic_lock" />
+            <EditText
+                android:id="@+id/etPasswordReg"
+                style="@style/FieldInput"
+                android:hint="Masukkan password"
+                android:inputType="textPassword" />
+            <ImageView
+                android:id="@+id/btnTogglePasswordReg"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="Lihat password"
+                android:src="@drawable/ic_visibility_off" />
+        </LinearLayout>
+
+        <!-- ===== Status (Spinner) ===== -->
+        <TextView style="@style/LabelInput" android:text="Status" />
+
+        <LinearLayout style="@style/BoxInput">
+            <ImageView style="@style/IconInput" android:src="@drawable/ic_group" />
+            <Spinner
+                android:id="@+id/spinnerStatusReg"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@null" />
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_arrow_drop_down" />
+        </LinearLayout>
+
+        <!-- ===== Tombol Register & Reset ===== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:orientation="horizontal">
+
+            <!-- Tombol Register sengaja tanpa aksi (sesuai ketentuan soal) -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDaftar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/ink"
+                android:text="Register"
+                android:textColor="@color/white"
+                app:cornerRadius="10dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnResetReg"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Reset"
+                android:textColor="@color/ink"
+                app:cornerRadius="10dp"
+                app:strokeColor="@color/card_stroke" />
+        </LinearLayout>
+
+        <!-- ===== Link ke Login ===== -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sudah punya akun? "
+                android:textColor="@color/text_secondary"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/tvKeLogin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Masuk disini"
+                android:textColor="@color/ink"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

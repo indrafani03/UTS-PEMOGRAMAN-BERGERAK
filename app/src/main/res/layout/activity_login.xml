@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Layout Login (tema INFO KAMPUS) -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fillViewport="true"
+    tools:context=".Login">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- ===== Logo UNSIA (rasio asli dijaga agar tidak gepeng) ===== -->
+        <ImageView
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="72dp"
+            android:adjustViewBounds="true"
+            android:contentDescription="Logo UNSIA"
+            android:scaleType="fitCenter"
+            android:src="@drawable/logounsia" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="12dp"
+            android:text="INFO KAMPUS"
+            android:textColor="@color/ink"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Silakan login untuk melanjutkan"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp" />
+
+        <!-- ===== Username ===== -->
+        <TextView style="@style/LabelInput" android:text="Username" />
+
+        <LinearLayout style="@style/BoxInput">
+            <ImageView style="@style/IconInput" android:src="@drawable/ic_person" />
+            <EditText
+                android:id="@+id/etUsername"
+                style="@style/FieldInput"
+                android:hint="Masukkan username"
+                android:inputType="text" />
+        </LinearLayout>
+
+        <!-- ===== Password ===== -->
+        <TextView style="@style/LabelInput" android:text="Password" />
+
+        <LinearLayout style="@style/BoxInput">
+            <ImageView style="@style/IconInput" android:src="@drawable/ic_lock" />
+            <EditText
+                android:id="@+id/etPassword"
+                style="@style/FieldInput"
+                android:hint="Masukkan password"
+                android:inputType="textPassword" />
+            <!-- Tombol mata untuk menampilkan/menyembunyikan password -->
+            <ImageView
+                android:id="@+id/btnTogglePassword"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="Lihat password"
+                android:src="@drawable/ic_visibility_off" />
+        </LinearLayout>
+
+        <!-- ===== Status (Spinner) ===== -->
+        <TextView style="@style/LabelInput" android:text="Status" />
+
+        <LinearLayout style="@style/BoxInput">
+            <ImageView style="@style/IconInput" android:src="@drawable/ic_group" />
+            <Spinner
+                android:id="@+id/spinnerStatus"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@null" />
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_arrow_drop_down" />
+        </LinearLayout>
+
+        <!-- ===== Tombol Login & Reset ===== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLogin"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/ink"
+                android:text="Login"
+                android:textColor="@color/white"
+                app:cornerRadius="10dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnReset"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Reset"
+                android:textColor="@color/ink"
+                app:cornerRadius="10dp"
+                app:strokeColor="@color/card_stroke" />
+        </LinearLayout>
+
+        <!-- ===== Link ke Register ===== -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Belum punya akun? "
+                android:textColor="@color/text_secondary"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/tvKeRegister"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Buat disini"
+                android:textColor="@color/ink"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 3 menu untuk BottomNavigationView di Dashboard -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_beranda"
+        android:icon="@drawable/ic_home"
+        android:title="Menu 1" />
+
+    <item
+        android:id="@+id/menu_buku"
+        android:icon="@drawable/ic_list"
+        android:title="Menu 2" />
+
+    <item
+        android:id="@+id/menu_profil"
+        android:icon="@drawable/ic_person"
+        android:title="Menu 3" />
+
+</menu>

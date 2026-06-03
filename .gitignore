@@ -1,0 +1,38 @@
+# ---- Gradle ----
+.gradle/
+build/
+captures/
+
+# ---- Android Studio / IntelliJ ----
+*.iml
+.idea/
+# Jika ingin men-share sebagian config IDE, hapus baris .idea/ di atas
+# lalu gunakan pengecualian seperti contoh berikut:
+# !.idea/codeStyles/
+# !.idea/gradle.xml
+
+# ---- Local config (rahasia / khusus mesin) ----
+local.properties
+keystore.properties
+
+# ---- Build & native ----
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+.externalNativeBuild/
+.cxx/
+release/
+
+# ---- Signing / Keystore (JANGAN di-commit) ----
+*.jks
+*.keystore
+
+# ---- Logs & temp ----
+*.log
+*.hprof
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db

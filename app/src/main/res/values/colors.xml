@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Warna kustom untuk tampilan INFO KAMPUS -->
+    <color name="ink">#1C1C1E</color>            <!-- teks utama / tombol gelap -->
+    <color name="text_secondary">#6E6E73</color>  <!-- teks abu-abu -->
+    <color name="card_bg">#FAFAFA</color>         <!-- latar kartu -->
+    <color name="card_stroke">#E5E5EA</color>     <!-- garis tepi kartu/input -->
+    <color name="badge_gray">#EFEFF0</color>      <!-- badge "Akses Penuh" -->
+    <color name="badge_yellow">#FBE9B7</color>    <!-- badge "Akses Terbatas" -->
+    <color name="badge_yellow_text">#8A6D1B</color>
+    <color name="icon_tint">#3A3A3C</color>
+</resources>
